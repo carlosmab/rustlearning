@@ -1,5 +1,5 @@
 # Build output
-*/target
+target/
 
 # Backup files from rustfmt
 **/*.rs.bk
